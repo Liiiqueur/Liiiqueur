@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">LIQUEUR — Forensic Intelligence Lab</title>
+  <desc id="desc">A restrained forensic research identity with a digital evidence trace motif.</desc>
+  <rect width="1200" height="360" rx="8" fill="#101311"/>
+  <path d="M0 286H1200" stroke="#668A73" stroke-width="1" opacity=".8"/>
+  <path d="M64 56V304" stroke="#668A73" stroke-width="3"/>
+  <text x="92" y="139" fill="#F2F1EB" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="8">LIQUEUR</text>
+  <text x="96" y="190" fill="#668A73" font-family="Arial, Helvetica, sans-serif" font-size="38" letter-spacing="2">FORENSIC INTELLIGENCE LAB</text>
+  <text x="96" y="247" fill="#F2F1EB" font-family="Arial, Helvetica, sans-serif" font-size="34">Reconstructing the truth from digital traces.</text>
+  <g transform="translate(900 74)" fill="none" stroke="#668A73" stroke-width="2">
+    <path d="M0 42H74L104 12H158L190 44H244"/>
+    <path d="M0 92H52L84 124H148L180 92H244"/>
+    <path d="M0 142H88L116 114H174L204 142H244"/>
+    <circle cx="74" cy="42" r="5" fill="#668A73"/><circle cx="158" cy="12" r="5" fill="#668A73"/>
+    <circle cx="84" cy="124" r="5" fill="#668A73"/><circle cx="180" cy="92" r="5" fill="#668A73"/>
+    <circle cx="116" cy="114" r="5" fill="#668A73"/><circle cx="204" cy="142" r="5" fill="#668A73"/>
+  </g>
+</svg>
