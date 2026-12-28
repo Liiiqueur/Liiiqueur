@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68">
-  <rect width="1200" height="68" fill="#101311"/>
-  <rect x="0.5" y="0.5" width="1199" height="67" fill="none" stroke="#F2F1EB" stroke-opacity="0.16"/>
-  <rect x="40" y="29" width="8" height="8" fill="#668A73"/>
-  <text x="58" y="38" fill="#F2F1EB" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2" font-weight="600">LIQUEUR</text>
-  <text x="148" y="38" fill="#737C75" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1">PRECISION · INTEGRITY · INTELLIGENCE · REPRODUCIBILITY</text>
-  <text x="1160" y="38" text-anchor="end" fill="#668A73" font-family="ui-monospace, monospace" font-size="11">LIIIQUEUR.GITHUB.IO · FORLIQ.TISTORY.COM</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="54" viewBox="0 0 960 54" role="img" aria-label="LIQUEUR Forensic Intelligence Lab 원칙">
+  <rect width="960" height="54" fill="#101311"/>
+  <rect x="0.5" y="0.5" width="959" height="53" fill="none" stroke="#F2F1EB" stroke-opacity="0.14"/>
+  <rect x="0" y="0" width="4" height="54" fill="#315D49"/>
+  <text x="28" y="32" fill="#F2F1EB" font-family="ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="1.8">LIQUEUR</text>
+  <text x="116" y="32" fill="#737C75" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="0.8">PRECISION · INTEGRITY · REPRODUCIBILITY</text>
+  <text x="932" y="32" text-anchor="end" fill="#668A73" font-family="ui-monospace, monospace" font-size="11.5">FORLIQ.TISTORY.COM</text>
 </svg>
