@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="262" viewBox="0 0 1200 262">
+  <rect width="1200" height="262" fill="#101311"/>
+  <rect x="0.5" y="0.5" width="1199" height="261" fill="none" stroke="#F2F1EB" stroke-opacity="0.16"/>
+
+  <text x="40" y="34" fill="#668A73" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">01 / RESEARCH SCOPE</text>
+  <text x="1160" y="34" text-anchor="end" fill="#737C75" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">VERIFIED FROM PROFILE README</text>
+  <line x1="40" y1="48" x2="1160" y2="48" stroke="#F2F1EB" stroke-opacity="0.12"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <!-- Row 1 -->
+    <rect x="40" y="64" width="362" height="80" fill="#191F1B" stroke="#F2F1EB" stroke-opacity="0.1"/>
+    <rect x="40" y="64" width="3" height="80" fill="#315D49"/>
+    <text x="58" y="88" fill="#737C75" font-family="ui-monospace, monospace" font-size="10">01 · BLOG TOPIC</text>
+    <text x="58" y="110" fill="#F2F1EB" font-size="15.5" font-weight="700">Windows Forensics</text>
+    <text x="58" y="130" fill="#A8B0AA" font-size="11.5">윈도우 아티팩트 · NTFS · Registry · Event Logs</text>
+
+    <rect x="419" y="64" width="362" height="80" fill="#191F1B" stroke="#F2F1EB" stroke-opacity="0.1"/>
+    <rect x="419" y="64" width="3" height="80" fill="#315D49"/>
+    <text x="437" y="88" fill="#737C75" font-family="ui-monospace, monospace" font-size="10">02 · BLOG TOPIC</text>
+    <text x="437" y="110" fill="#F2F1EB" font-size="15.5" font-weight="700">Mobile Forensics</text>
+    <text x="437" y="130" fill="#A8B0AA" font-size="11.5">모바일 포렌식 · SQLite · App Artifacts</text>
+
+    <rect x="798" y="64" width="362" height="80" fill="#191F1B" stroke="#315D49" stroke-opacity="0.9"/>
+    <rect x="798" y="64" width="3" height="80" fill="#668A73"/>
+    <text x="816" y="88" fill="#668A73" font-family="ui-monospace, monospace" font-size="10">03 · FEATURED PROJECT</text>
+    <text x="816" y="110" fill="#F2F1EB" font-size="15.5" font-weight="700">Cloud Forensics</text>
+    <text x="816" y="130" fill="#A8B0AA" font-size="11.5">Amazon EKS · Token Theft · JTI · Hash Chain</text>
+
+    <!-- Row 2 -->
+    <rect x="40" y="158" width="362" height="80" fill="#191F1B" stroke="#F2F1EB" stroke-opacity="0.1"/>
+    <rect x="40" y="158" width="3" height="80" fill="#315D49"/>
+    <text x="58" y="182" fill="#737C75" font-family="ui-monospace, monospace" font-size="10">04 · BLOG TOPIC</text>
+    <text x="58" y="204" fill="#F2F1EB" font-size="15.5" font-weight="700">Digital Evidence</text>
+    <text x="58" y="224" fill="#A8B0AA" font-size="11.5">Disk · Database · Integrity · Timeline</text>
+
+    <rect x="419" y="158" width="362" height="80" fill="#191F1B" stroke="#315D49" stroke-opacity="0.9"/>
+    <rect x="419" y="158" width="3" height="80" fill="#668A73"/>
+    <text x="437" y="182" fill="#668A73" font-family="ui-monospace, monospace" font-size="10">05 · FEATURED PROJECT</text>
+    <text x="437" y="204" fill="#F2F1EB" font-size="15.5" font-weight="700">Binary Analysis</text>
+    <text x="437" y="224" fill="#A8B0AA" font-size="11.5">C Source &amp; Binary · LLVM IR · Secure Coding</text>
+
+    <rect x="798" y="158" width="362" height="80" fill="#191F1B" stroke="#315D49" stroke-opacity="0.9"/>
+    <rect x="798" y="158" width="3" height="80" fill="#668A73"/>
+    <text x="816" y="182" fill="#668A73" font-family="ui-monospace, monospace" font-size="10">06 · FEATURED PROJECT</text>
+    <text x="816" y="204" fill="#F2F1EB" font-size="15.5" font-weight="700">AI &amp; Security</text>
+    <text x="816" y="224" fill="#A8B0AA" font-size="11.5">LSTM Detection · WGAN-GP IDS Augmentation</text>
+  </g>
+</svg>

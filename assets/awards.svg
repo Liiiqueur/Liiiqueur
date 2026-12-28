@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136">
+  <rect width="1200" height="136" fill="#101311"/>
+  <rect x="0.5" y="0.5" width="1199" height="135" fill="none" stroke="#F2F1EB" stroke-opacity="0.16"/>
+  <text x="40" y="34" fill="#668A73" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">03 / RECOGNITION</text>
+  <line x1="40" y1="48" x2="1160" y2="48" stroke="#F2F1EB" stroke-opacity="0.12"/>
+  <rect x="40" y="64" width="1120" height="50" fill="#191F1B" stroke="#315D49"/>
+  <text x="62" y="95" fill="#668A73" font-family="ui-monospace, monospace" font-size="14" font-weight="700">2026</text>
+  <text x="130" y="95" fill="#F2F1EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700">국제 디지털포렌식 챌린지 2026 — 기술공모 부문 대상</text>
+  <text x="1138" y="94" text-anchor="end" fill="#99BCA5" font-family="ui-monospace, monospace" font-size="11.5">국가정보원장상 · VERIFIED</text>
+</svg>
